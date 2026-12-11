@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deshmukh Farms — Editorial Luxury Wedding Venue | Virar–Nallasopara Link Road</title>
+  <meta name="description" content="Deshmukh Farms, managed by Om Sai Ram Event Company & Shree Event Planners. Open-air luxury wedding venue on 90 Ft. Road, Virar–Nallasopara Link Road, Nallasopara East." />
+
+  <!-- Editorial Typography: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Define image fallback early in <head> before any <img> fires onerror -->
+  <script>
+    window.applyFallback = function (img, fallbackUrl) {
+      if (!img.dataset.fallbackApplied) {
+        img.dataset.fallbackApplied = 'true';
+        img.src = fallbackUrl;
+      }
+    };
+  </script>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            editorial: {
+              ivory: '#F8F6F0',
+              white: '#FFFFFF',
+              stone: '#ECE8DF',
+              charcoal: '#242220',
+              taupe: '#514D46',
+              slate: '#4A5058',
+              slateHover: '#373C43',
+              gold: '#80652F'
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html,
+    body {
+      background-color: #F8F6F0;
+      color: #242220;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    @media (max-width: 639px) {
+      button {
+        min-height: 44px;
+      }
+
+      input[type="range"] {
+        min-height: 44px;
+        touch-action: pan-y;
+      }
+
+      input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+      }
+
+      .btn-whatsapp {
+        min-height: 44px;
+      }
+    }
+
+    /* Smooth View Transition */
+    .page-view {
+      display: none;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .page-view.active {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Page-Load Hero Stagger Entrance */
+    @keyframes heroFadeUp {
+      0% {
+        opacity: 0;
+        transform: translateY(26px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .hero-animate {
+      opacity: 0;
+      animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-delay-1 { animation-delay: 0.08s; }
+    .hero-delay-2 { animation-delay: 0.20s; }
+    .hero-delay-3 { animation-delay: 0.32s; }
+    .hero-delay-4 { animation-delay: 0.44s; }
+    .hero-delay-5 { animation-delay: 0.56s; }
+    .hero-delay-6 { animation-delay: 0.68s; }
+
+    /* Scroll-Triggered Stagger Reveals */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .stagger-1 { transition-delay: 0.08s; }
+    .stagger-2 { transition-delay: 0.18s; }
+    .stagger-3 { transition-delay: 0.28s; }
+    .stagger-4 { transition-delay: 0.38s; }
+
+    /* Slow Continuous Rotation for 6-Point Starburst Accent */
+    @keyframes starburstSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .starburst-rotate {
+      animation: starburstSpin 24s linear infinite;
+      transform-origin: center;
+    }
+
+    /* Editorial Outlined Button */
+    .btn-editorial-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #242220;
+      background-color: transparent;
+      color: #242220;
+      padding: 0.72rem 2.1rem;
+      font-size: 0.8125rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      border-radius: 9999px;
+      transition: background-color 0.28s ease, color 0.28s ease, transform 0.2s ease;
+    }
+    .btn-editorial-outline:hover {
+      background-color: #242220;
+      color: #F8F6F0;
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border: 0;
+      background-color: #25D366;
+      color: #FFFFFF;
+      padding: 0.72rem 2.1rem;
+      font-size: 0.8125rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      border-radius: 9999px;
+      transition: background-color 0.28s ease, transform 0.2s ease;
+    }
+    .btn-whatsapp:hover {
+      background-color: #1EBE5D;
+      transform: translateY(-1px);
+    }
+
+    /* Editorial Solid Slate Button */
+    .btn-editorial-solid {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #4A5058;
+      color: #FFFFFF;
+      padding: 0.85rem 2rem;
+      font-size: 0.85rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      border-radius: 8px;
+      transition: background-color 0.28s ease, transform 0.2s ease;
+    }
+    .btn-editorial-solid:hover {
+      background-color: #242220;
+      transform: translateY(-1px);
+    }
+
+    /* Crisp White Bordered Form Inputs with Soft Rounded Corners */
+    .editorial-input {
+      width: 100%;
+      background-color: #FFFFFF;
+      border: 1px solid #C8C3B8;
+      border-radius: 8px;
+      padding: 0.72rem 0.9rem;
+      font-size: 0.875rem;
+      font-weight: 300;
+      color: #242220;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .editorial-input:focus {
+      outline: none;
+      border-color: #242220;
+      box-shadow: 0 0 0 1px #242220;
+    }
+
+    /* Smooth Rounded Photo Frame + Gentle Elevation & Zoom */
+    .photo-frame {
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 14px 34px -12px rgba(36, 34, 32, 0.14);
+      transform: translateZ(0);
+    }
+    .photo-frame-panoramic {
+      overflow: hidden;
+      border-radius: 24px;
+      box-shadow: 0 18px 42px -14px rgba(36, 34, 32, 0.16);
+      transform: translateZ(0);
+    }
+    .photo-frame img {
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .photo-frame:hover img {
+      transform: scale(1.05);
+    }
+
+    /* Parallax Banner Image */
+    .parallax-img {
+      will-change: transform;
+      transition: transform 0.12s linear;
+    }
+
+    /* Nav Active Indicator */
+    .nav-item {
+      position: relative;
+      color: #6E6A63;
+      transition: color 0.25s ease;
+    }
+    .nav-item:hover,
+    .nav-item.active-nav {
+      color: #242220;
+    }
+    .nav-item::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 1px;
+      background-color: #242220;
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .nav-item.active-nav::after,
+    .nav-item:hover::after {
+      transform: scaleX(1);
+    }
+
+    /* Hide Horizontal Scrollbar on Carousel */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-editorial-ivory text-editorial-charcoal antialiased selection:bg-editorial-charcoal selection:text-editorial-ivory">
+
+  <!-- ==================== STICKY EDITORIAL HEADER ==================== -->
+  <header class="sticky top-0 z-40 border-b border-editorial-stone bg-editorial-ivory/95 backdrop-blur-md">
+    <div class="mx-auto flex h-20 max-w-[1380px] items-center justify-between px-5 sm:px-10 lg:px-14">
+      <!-- Left: Editorial Serif Brand Wordmark -->
+      <button type="button"
+              data-route="home"
+              class="route-link text-left font-serif text-2xl font-normal tracking-tight text-editorial-charcoal transition hover:opacity-75 sm:text-[26px] focus:outline-none">
+        Deshmukh Farms
+      </button>
+
+      <!-- Right: Clean Spaced Navigation Links -->
+      <nav aria-label="Primary Navigation" class="hidden items-center gap-8 text-[13.5px] font-light tracking-wide md:flex lg:gap-10">
+        <button type="button" data-route="home" class="route-link nav-item active-nav py-1">Home</button>
+        <button type="button" data-route="about" class="route-link nav-item py-1">About</button>
+        <button type="button" data-route="services" class="route-link nav-item py-1">Services</button>
+        <button type="button" data-route="gallery" class="route-link nav-item py-1">Gallery</button>
+        <button type="button" data-scroll="contact" class="scroll-contact-link nav-item py-1">Contact</button>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button id="mobileMenuBtn"
+              type="button"
+              aria-label="Open Menu"
+              aria-expanded="false"
+              class="flex h-11 w-11 items-center justify-center rounded-lg border border-editorial-stone text-editorial-charcoal md:hidden">
+        <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+          <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden border-t border-editorial-stone bg-editorial-ivory px-5 py-5 md:hidden">
+      <div class="flex flex-col space-y-4 text-sm font-light">
+        <button type="button" data-route="home" class="route-link mobile-nav-btn text-left py-1 text-editorial-charcoal">Home</button>
+        <button type="button" data-route="about" class="route-link mobile-nav-btn text-left py-1 text-editorial-taupe">About</button>
+        <button type="button" data-route="services" class="route-link mobile-nav-btn text-left py-1 text-editorial-taupe">Services</button>
+        <button type="button" data-route="gallery" class="route-link mobile-nav-btn text-left py-1 text-editorial-taupe">Gallery</button>
+        <button type="button" data-scroll="contact" class="scroll-contact-link mobile-nav-btn text-left py-1 text-editorial-taupe">Contact</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== VIEW 1: HOME PAGE ==================== -->
+  <main id="view-home" class="page-view active">
+    <!-- 1A. Centered Editorial Hero + 4-Card Staggered Photo Showcase -->
+    <section class="mx-auto max-w-[1380px] px-5 pb-16 pt-10 sm:px-10 sm:pb-20 sm:pt-20 lg:px-14 lg:pb-28">
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="hero-animate hero-delay-1 text-xs font-normal uppercase tracking-[0.22em] text-editorial-gold">
+          Virar – Nallasopara Link Road
+        </p>
+        <h1 class="hero-animate hero-delay-1 mt-3 font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-editorial-charcoal sm:text-7xl lg:text-[82px]">
+          Deshmukh Farms
+        </h1>
+        <p class="hero-animate hero-delay-2 mx-auto mt-5 max-w-xl text-sm font-light leading-relaxed text-editorial-taupe sm:text-[15.5px]">
+          Crafting dream weddings and grand celebrations with attention to every detail at Virar–Nallasopara&rsquo;s premier open-air estate.
+        </p>
+        <div class="hero-animate hero-delay-3 mt-8">
+          <button type="button" data-route="services" class="route-link btn-editorial-outline">
+            Explore More
+          </button>
+        </div>
+      </div>
+
+      <!-- 4-Column Staggered Editorial Photo Strip with Smooth Rounded Edges -->
+      <div class="mt-10 grid grid-cols-1 items-center gap-5 sm:mt-16 sm:grid-cols-2 sm:gap-6 lg:mt-20 lg:grid-cols-12 lg:gap-7">
+        <div class="hero-animate hero-delay-3 photo-frame lg:col-span-3">
+          <img data-venue-photo="158832.png"
+               src="./images/client-photo-02.png"
+               onerror="applyFallback(this, './158832.png')"
+               alt="Illuminated Welcome Deshmukh Farm royal entrance archway"
+               class="h-[240px] w-full object-cover sm:h-[420px] lg:h-[420px]" />
+        </div>
+
+        <div class="hero-animate hero-delay-4 photo-frame lg:col-span-3 lg:mt-10">
+          <img data-venue-photo="158846.jpg"
+               src="./images/client-photo-07.webp"
+               onerror="applyFallback(this, './158846.jpg')"
+               alt="Grand palace wedding stage with floral garlands and Raja-Rani sofa"
+               class="h-[240px] w-full object-cover sm:h-[420px] lg:h-[310px]" />
+        </div>
+
+        <div class="hero-animate hero-delay-5 photo-frame lg:col-span-3 lg:-mt-4">
+          <img data-venue-photo="158855.png"
+               src="./images/client-photo-03.png"
+               onerror="applyFallback(this, './158855.png')"
+               alt="Golden marigold archway tunnel and illuminated canopy at Deshmukh Farms"
+               class="h-[240px] w-full object-cover sm:h-[420px] lg:h-[440px]" />
+        </div>
+
+        <div class="hero-animate hero-delay-6 photo-frame lg:col-span-3 lg:mt-6">
+          <img data-venue-photo="158833.png"
+               src="./images/client-photo-08.jpg"
+               onerror="applyFallback(this, './158833.png')"
+               alt="Illuminated draped dining canopy and round banquet tables at Deshmukh Farms"
+               class="h-[240px] w-full object-cover sm:h-[420px] lg:h-[290px]" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 1B. Editorial Left-Aligned About Block + Rounded Panoramic Parallax Banner -->
+    <section class="border-t border-editorial-stone/70 pt-20 lg:pt-28">
+      <div class="mx-auto max-w-[1380px] px-5 sm:px-10 lg:px-14">
+        <div class="reveal-on-scroll max-w-2xl">
+          <h2 class="font-serif text-3xl font-light tracking-tight text-editorial-charcoal sm:text-5xl">
+            About Our Venue
+          </h2>
+          <p class="mt-6 text-sm font-light leading-[1.85] text-editorial-taupe sm:text-[15.5px]">
+            Located on 90 Ft. Road along the Virar – Nallasopara Link Road (Near Mohak City, Pragati Nagar, Nallasopara East), <strong class="font-normal text-editorial-charcoal">Deshmukh Farms</strong> is a premier open-air wedding and celebration estate thoughtfully managed by <strong class="font-normal text-editorial-charcoal">Om Sai Ram Event Company &amp; Shree Event Planners</strong>. True to our philosophy—<em>&ldquo;Not only an event company, but part of your day memoire&rdquo;</em>—we bring together an expansive 800-seated to 1,400-floating capacity lawn, bespoke theme architecture, and turnkey hospitality for evening celebrations from 7:00 PM to 12:00 AM.
+          </p>
+          <div class="mt-8">
+            <button type="button" data-route="about" class="route-link btn-editorial-outline">
+              About
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wide Rounded Panoramic Wedding Banner with Continuous Scroll Parallax -->
+      <div class="reveal-on-scroll mx-auto mt-10 max-w-[1440px] px-5 sm:mt-16 sm:px-8 lg:mt-20 lg:px-12">
+        <div class="photo-frame-panoramic relative h-[240px] w-full sm:h-[420px] lg:h-[520px]">
+          <img data-venue-photo="158831.png"
+               src="./images/client-photo-01.png"
+               onerror="applyFallback(this, './158831.png')"
+               alt="Aerial evening overview of Deshmukh Farms grand lawn, canopy, entrance gate, and stage"
+               class="parallax-img h-[120%] w-full -mt-[5%] object-cover" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 1C. Our Services Section — Centered Heading + 2x2 Editorial Grid -->
+    <section class="mx-auto max-w-[1380px] px-5 py-16 sm:px-10 sm:py-24 lg:px-14 lg:py-32">
+      <div class="reveal-on-scroll text-center">
+        <h2 class="font-serif text-3xl font-light tracking-tight text-editorial-charcoal sm:text-5xl">
+          Our Services
+        </h2>
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 gap-x-12 gap-y-16 md:grid-cols-2 lg:mt-20 lg:gap-x-16 lg:gap-y-20">
+        <!-- Service 1 -->
+        <article class="reveal-on-scroll stagger-1 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-[28px] font-normal text-editorial-charcoal">
+              Grand Open Lawn
+            </h3>
+            <p class="mt-3 text-sm font-light leading-relaxed text-editorial-taupe">
+              800 seated &amp; up to 1,400 floating capacity on 90 Ft. Road, Virar–Nallasopara Link Road (₹60,000/- evening slot, 7:00 PM – 12:00 AM) with spacious guest movement and generator backup.
+            </p>
+          </div>
+          <div class="photo-frame mt-7">
+            <img data-venue-photo="158831.png"
+                 src="./images/client-photo-01.png"
+                 onerror="applyFallback(this, './158831.png')"
+                 alt="Aerial evening view of the Grand Open Lawn at Deshmukh Farms"
+                 class="h-[280px] w-full object-cover sm:h-[330px]" />
+          </div>
+        </article>
+
+        <!-- Service 2 -->
+        <article class="reveal-on-scroll stagger-2 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-[28px] font-normal text-editorial-charcoal">
+              Complete Theme Decor
+            </h3>
+            <p class="mt-3 text-sm font-light leading-relaxed text-editorial-taupe">
+              Complete ₹1,00,000/- full-ground setup featuring Theme Gate, Grand Stage, Designer Entry Tunnel, Full Carpet, Lighting, Vidhi Mandap, Raja-Rani VIP Sofa, DJ &amp; Live Fountain.
+            </p>
+          </div>
+          <div class="photo-frame mt-7">
+            <img data-venue-photo="158849.jpg"
+                 src="./images/client-photo-05.jpg"
+                 onerror="applyFallback(this, './158849.jpg')"
+                 alt="Draped chandelier pavilion leading to floral circular stage at Deshmukh Farms"
+                 class="h-[280px] w-full object-cover sm:h-[330px]" />
+          </div>
+        </article>
+
+        <!-- Service 3 -->
+        <article class="reveal-on-scroll stagger-1 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-[28px] font-normal text-editorial-charcoal">
+              Pure Veg Royal Catering
+            </h3>
+            <p class="mt-3 text-sm font-light leading-relaxed text-editorial-taupe">
+              Bespoke multi-cuisine menus from ₹350 to ₹600 per plate plus ₹150 Morning Breakfast Combos and live chaat &amp; mocktail counters.
+            </p>
+          </div>
+          <div class="photo-frame mt-7">
+            <img data-venue-photo="158834.png"
+                 src="./images/client-photo-09.jpg"
+                 onerror="applyFallback(this, './158834.png')"
+                 alt="Royal elephant centerpiece buffet counter and draped banquet hall at Deshmukh Farms"
+                 class="h-[280px] w-full object-cover sm:h-[330px]" />
+          </div>
+        </article>
+
+        <!-- Service 4 -->
+        <article class="reveal-on-scroll stagger-2 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-[28px] font-normal text-editorial-charcoal">
+              Bespoke Event Planning
+            </h3>
+            <p class="mt-3 text-sm font-light leading-relaxed text-editorial-taupe">
+              End-to-end coordination by Abhishesh Singh &amp; Prathmesh Singh of Om Sai Ram Event Company &amp; Shree Event Planners with bridal dressing rooms and dedicated hospitality staff.
+            </p>
+          </div>
+          <div class="photo-frame mt-7">
+            <img data-venue-photo="158836.png"
+                 src="./images/client-photo-04.jpg"
+                 onerror="applyFallback(this, './158836.png')"
+                 alt="Traditional carved white Vidhi Mandap with floral garland and brass lamps"
+                 class="h-[280px] w-full object-cover sm:h-[330px]" />
+          </div>
+        </article>
+      </div>
+
+      <div class="reveal-on-scroll mt-14 text-center">
+        <button type="button" data-route="services" class="route-link btn-editorial-outline">
+          View Full Menu &amp; Packages
+        </button>
+      </div>
+    </section>
+
+    <!-- 1D. Horizontal Gallery Strip Section -->
+    <section class="border-t border-editorial-stone/70 py-20 lg:py-28">
+      <div class="relative">
+        <button id="galleryPrevBtn"
+                type="button"
+                aria-label="Scroll gallery left"
+                class="absolute left-2 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-editorial-stone bg-editorial-ivory/90 text-editorial-charcoal shadow-md backdrop-blur-sm transition hover:bg-editorial-charcoal hover:text-editorial-ivory">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+          </svg>
+        </button>
+        <button id="galleryNextBtn"
+                type="button"
+                aria-label="Scroll gallery right"
+                class="absolute right-2 top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-editorial-stone bg-editorial-ivory/90 text-editorial-charcoal shadow-md backdrop-blur-sm transition hover:bg-editorial-charcoal hover:text-editorial-ivory">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6" />
+          </svg>
+        </button>
+        <div id="galleryTrack" class="no-scrollbar flex cursor-grab snap-x snap-mandatory gap-6 overflow-x-auto px-5 pb-4 active:cursor-grabbing sm:px-10 lg:px-14">
+        <button type="button"
+                data-lightbox-key="158831.png"
+                data-lightbox-caption="Aerial Evening View of Deshmukh Farms Lawn, Canopy &amp; Stage"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158831.png"
+               src="./images/client-photo-01.png"
+               onerror="applyFallback(this, './158831.png')"
+               alt="Aerial evening view of Deshmukh Farms lawn"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Aerial Estate View &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158832.png"
+                data-lightbox-caption="Illuminated Welcome Deshmukh Farm Archway — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158832.png"
+               src="./images/client-photo-02.png"
+               onerror="applyFallback(this, './158832.png')"
+               alt="Welcome Deshmukh Farm royal entrance gate"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Palace Entrance &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158846.jpg"
+                data-lightbox-caption="Grand Palace Stage &amp; Raja-Rani VIP Sofa — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158846.jpg"
+               src="./images/client-photo-07.webp"
+               onerror="applyFallback(this, './158846.jpg')"
+               alt="Royal palace wedding stage and Raja-Rani sofa"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Royal Palace Stage &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158836.png"
+                data-lightbox-caption="Traditional Carved White Vidhi Mandap — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158836.png"
+               src="./images/client-photo-04.jpg"
+               onerror="applyFallback(this, './158836.png')"
+               alt="Traditional carved white Vidhi Mandap with floral garland"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Vidhi Mandap &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158849.jpg"
+                data-lightbox-caption="Draped Chandelier Pavilion &amp; Floral Arch — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158849.jpg"
+               src="./images/client-photo-05.jpg"
+               onerror="applyFallback(this, './158849.jpg')"
+               alt="Draped chandelier pavilion and aisle seating"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Chandelier Pavilion &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158855.png"
+                data-lightbox-caption="Golden Marigold Archway Tunnel — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158855.png"
+               src="./images/client-photo-03.png"
+               onerror="applyFallback(this, './158855.png')"
+               alt="Golden marigold entryway tunnel"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Marigold Tunnel &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158852.jpg"
+                data-lightbox-caption="Fairy-Lit Garden Walkway &amp; Archways — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158852.jpg"
+               src="./images/client-photo-06.jpg"
+               onerror="applyFallback(this, './158852.jpg')"
+               alt="Fairy-lit garden walkway and floral arches"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Garden Walkway &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158833.png"
+                data-lightbox-caption="Illuminated Draped Canopy &amp; Banquet Tables — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158833.png"
+               src="./images/client-photo-08.jpg"
+               onerror="applyFallback(this, './158833.png')"
+               alt="Illuminated draped canopy and banquet dining"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Banquet Canopy &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158834.png"
+                data-lightbox-caption="Royal Elephant Buffet Counter &amp; Live Chafing Station — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158834.png"
+               src="./images/client-photo-09.jpg"
+               onerror="applyFallback(this, './158834.png')"
+               alt="Royal elephant buffet counter and chafing dishes"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Royal Buffet Station &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158835.png"
+                data-lightbox-caption="Golden Chafing Dishes &amp; Illuminated Catering Corridor — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="158835.png"
+               src="./images/client-photo-10.jpg"
+               onerror="applyFallback(this, './158835.png')"
+               alt="Golden chafing dishes and catering corridor"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Catering Corridor &nearr;
+          </span>
+        </button>
+
+        <button type="button"
+                data-lightbox-key="client-photo-11.jpg"
+                data-lightbox-caption="Wedding Celebration Detail — Deshmukh Farms"
+                class="lightbox-trigger photo-frame group relative w-[82vw] shrink-0 snap-start sm:w-[44vw] lg:w-[27.5vw] focus:outline-none">
+          <img data-venue-photo="client-photo-11.jpg"
+               src="./images/client-photo-11.jpg"
+               alt="Wedding celebration detail at Deshmukh Farms"
+               class="h-[390px] w-full object-cover sm:h-[450px]" />
+          <span class="absolute bottom-4 left-4 rounded-full bg-editorial-ivory/95 px-3.5 py-1.5 text-[11px] font-light tracking-wide text-editorial-charcoal opacity-0 shadow-sm transition group-hover:opacity-100">
+            Wedding Celebration &nearr;
+          </span>
+        </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== VIEW 2: DEDICATED ABOUT PAGE ==================== -->
+  <section id="view-about" class="page-view">
+    <div class="mx-auto max-w-[1380px] px-5 pb-16 pt-10 sm:px-10 sm:pt-20 lg:px-14">
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
+        <div class="reveal-on-scroll lg:col-span-5">
+          <h1 class="font-serif text-3xl font-light tracking-tight text-editorial-charcoal sm:text-5xl md:text-6xl lg:text-7xl">
+            About
+          </h1>
+        </div>
+
+        <div class="reveal-on-scroll stagger-1 lg:col-span-7">
+          <p class="text-sm font-light leading-[1.9] text-editorial-taupe sm:text-[15.5px]">
+            At <strong class="font-normal text-editorial-charcoal">Deshmukh Farms</strong>, managed by <strong class="font-normal text-editorial-charcoal">Om Sai Ram Event Company &amp; Shree Event Planners</strong>, we are passionate about creating unforgettable weddings tailored to each family&rsquo;s story. Conveniently situated on 90 Ft. Road, Virar – Nallasopara Link Road (Near Mohak City, Pragati Nagar, Nallasopara East), our estate offers an open-air canvas capable of hosting 800 seated guests and up to 1,400 floating guests in complete comfort.
+          </p>
+          <p class="mt-5 text-sm font-light leading-[1.9] text-editorial-taupe sm:text-[15.5px]">
+            Guided by our motto—<em>&ldquo;Not only an event company, but part of your day memoire&rdquo;</em>—our dedicated hospitality team oversees everything from theme entrance architecture and floral mandaps to pure-vegetarian royal catering, generator backup, and private bridal dressing suites.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <button type="button" data-route="services" class="route-link btn-editorial-outline">
+              Explore Packages
+            </button>
+            <button type="button" data-scroll="contact" class="scroll-contact-link btn-editorial-solid">
+              Book a Tour
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rounded Panoramic Architectural Photo with Parallax -->
+    <div class="reveal-on-scroll mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+      <div class="photo-frame-panoramic relative h-[240px] w-full sm:h-[420px] lg:h-[540px]">
+        <img data-venue-photo="158832.png"
+             src="./images/client-photo-02.png"
+             onerror="applyFallback(this, './158832.png')"
+             alt="Illuminated grand entrance of Deshmukh Farms at dusk"
+             class="parallax-img h-[120%] w-full -mt-[5%] object-cover" />
+      </div>
+    </div>
+
+    <!-- Key Venue Highlights & Management Team Details -->
+    <div class="mx-auto max-w-[1380px] px-5 py-16 sm:px-10 sm:py-20 lg:px-14 lg:py-28">
+      <div class="reveal-on-scroll grid grid-cols-1 gap-8 border-y border-editorial-stone py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
+          <p class="font-serif text-4xl font-light text-editorial-charcoal">1,400</p>
+          <p class="mt-2 text-xs font-normal uppercase tracking-wider text-editorial-taupe">Floating Guest Capacity (800 Seated)</p>
+        </div>
+        <div>
+          <p class="font-serif text-4xl font-light text-editorial-charcoal">7 PM – 12 AM</p>
+          <p class="mt-2 text-xs font-normal uppercase tracking-wider text-editorial-taupe">Prime Evening Event Slot</p>
+        </div>
+        <div>
+          <p class="font-serif text-4xl font-light text-editorial-charcoal">Generator</p>
+          <p class="mt-2 text-xs font-normal uppercase tracking-wider text-editorial-taupe">Uninterrupted Power Backup</p>
+        </div>
+        <div>
+          <p class="font-serif text-4xl font-light text-editorial-charcoal">Dedicated</p>
+          <p class="mt-2 text-xs font-normal uppercase tracking-wider text-editorial-taupe">On-Site Event Management</p>
+        </div>
+      </div>
+
+      <!-- Management Leadership -->
+      <div class="mt-16 grid grid-cols-1 gap-10 md:grid-cols-2">
+        <div class="reveal-on-scroll stagger-1 rounded-2xl border border-editorial-stone bg-editorial-white p-5 shadow-sm sm:p-10">
+          <p class="text-xs uppercase tracking-[0.2em] text-editorial-gold">Managing Partners</p>
+          <h2 class="mt-2 font-serif text-3xl font-normal text-editorial-charcoal">
+            Om Sai Ram Event Company &amp; Shree Event Planners
+          </h2>
+          <p class="mt-4 text-sm font-light leading-relaxed text-editorial-taupe">
+            With years of trusted wedding production across Vasai, Virar, and Nallasopara, our on-site planners coordinate decor execution, stage lighting, sound, and guest dining with calm precision.
+          </p>
+        </div>
+
+        <div class="reveal-on-scroll stagger-2 rounded-2xl border border-editorial-stone bg-editorial-white p-5 shadow-sm sm:p-10">
+          <p class="text-xs uppercase tracking-[0.2em] text-editorial-gold">Direct Event Desk</p>
+          <h2 class="mt-2 font-serif text-3xl font-normal text-editorial-charcoal">
+            Speak With Our Planners
+          </h2>
+          <div class="mt-4 space-y-2 text-sm font-light text-editorial-charcoal">
+            <p><span class="text-editorial-taupe">Abhishesh Singh:</span> +91 91392 98120 / +91 79775 82022</p>
+            <p><span class="text-editorial-taupe">Prathmesh Singh:</span> +91 90044 31892</p>
+            <p><span class="text-editorial-taupe">Email:</span> deshmukhfarmosr@gmail.com</p>
+            <p><span class="text-editorial-taupe">Also:</span> omsairameventcompany@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 3: DEDICATED SERVICES & PACKAGES PAGE ==================== -->
+  <section id="view-services" class="page-view">
+    <div class="mx-auto max-w-[1380px] px-5 pb-20 pt-10 sm:px-10 sm:pb-24 sm:pt-20 lg:px-14">
+      <div class="reveal-on-scroll max-w-3xl">
+        <p class="text-xs uppercase tracking-[0.22em] text-editorial-gold">Venue, Decor &amp; Pure Veg Catering</p>
+        <h1 class="mt-3 font-serif text-3xl font-light tracking-tight text-editorial-charcoal sm:text-5xl md:text-6xl">
+          Crafting Dream Weddings
+        </h1>
+      </div>
+
+      <!-- Two-Column Split -->
+      <div class="mt-16 grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
+        <!-- Left Column: Detailed Packages, 12-Point Decor Inclusions, Catering Tiers & Interactive Cost Estimator -->
+        <div class="space-y-12 lg:col-span-7">
+          <!-- 1. Ground Rent & Timings -->
+          <div class="reveal-on-scroll border-b border-editorial-stone pb-10">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 class="font-serif text-3xl font-normal text-editorial-charcoal">1. Deshmukh Farms Ground Rental</h2>
+              <span class="font-serif text-2xl font-medium text-editorial-charcoal">₹60,000/-</span>
+            </div>
+            <p class="mt-3 text-sm font-light leading-relaxed text-editorial-taupe">
+              Exclusive evening access to the entire open-air wedding lawn (<strong class="font-normal text-editorial-charcoal">7:00 PM to 12:00 AM</strong>), accommodating 800 seated guests and up to 1,400 floating guests, inclusive of bridal dressing rooms and generator backup.
+            </p>
+          </div>
+
+          <!-- 2. Complete Theme Decor Package (₹1,00,000/- with 12-point inclusions) -->
+          <div class="reveal-on-scroll border-b border-editorial-stone pb-10">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 class="font-serif text-3xl font-normal text-editorial-charcoal">2. Complete Ground Theme Decor</h2>
+              <span class="font-serif text-2xl font-medium text-editorial-charcoal">₹1,00,000/-</span>
+            </div>
+            <p class="mt-3 text-sm font-light leading-relaxed text-editorial-taupe">
+              Turnkey floral and architectural styling executed by Om Sai Ram Event Company &amp; Shree Event Planners, covering 12 comprehensive inclusions:
+            </p>
+            <ol class="mt-5 grid grid-cols-1 gap-x-6 gap-y-2.5 text-[13.5px] font-light text-editorial-charcoal sm:grid-cols-2">
+              <li>01. Grand Theme Entrance Gate</li>
+              <li>02. Designer Wedding Reception Stage</li>
+              <li>03. Illuminated Floral Entry Tunnel</li>
+              <li>04. Full Ground Wall-to-Wall Carpet</li>
+              <li>05. Complete Ambient Ground &amp; Tree Lighting</li>
+              <li>06. Traditional Decorated Vidhi Mandap</li>
+              <li>07. Royal Raja-Rani Bride &amp; Groom Sofa Set</li>
+              <li>08. Plush VIP Family Lounge Sofa Seating</li>
+              <li>09. Guest Chairs with Crisp Covers &amp; Bows</li>
+              <li>10. Covered Buffet &amp; Live Counter Canopy</li>
+              <li>11. Professional DJ &amp; Sound Setup</li>
+              <li>12. Decorative Live Welcome Fountain</li>
+            </ol>
+          </div>
+
+          <!-- 3. Pure Veg Royal Catering Tiers -->
+          <div class="reveal-on-scroll border-b border-editorial-stone pb-10">
+            <h2 class="font-serif text-3xl font-normal text-editorial-charcoal">3. Pure Veg Royal Catering Tiers</h2>
+            <p class="mt-2 text-sm font-light text-editorial-taupe">
+              Freshly prepared pure-vegetarian wedding feasts crafted for your guest list (per-plate pricing):
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <button type="button" data-catering-menu="classic" class="group rounded-2xl border border-editorial-stone bg-editorial-white p-5 text-left shadow-sm transition hover:border-editorial-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-editorial-gold">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="font-serif text-2xl font-normal text-editorial-charcoal">Classic Menu</h3>
+                  <span class="font-medium text-editorial-charcoal">₹350 / plate</span>
+                </div>
+                <p class="mt-2 text-xs font-light leading-relaxed text-editorial-taupe">
+                  Welcome drink, 1 soup/starter, 2 paneer &amp; seasonal veg mains, dal, jeera rice/pulao, assorted Indian breads, salad, papad, pickle &amp; 1 signature sweet.
+                </p>
+                <span class="mt-4 block text-[11px] font-normal text-editorial-gold">Click to view full dish list ↗</span>
+              </button>
+
+              <button type="button" data-catering-menu="silver" class="group rounded-2xl border border-editorial-stone bg-editorial-white p-5 text-left shadow-sm transition hover:border-editorial-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-editorial-gold">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="font-serif text-2xl font-normal text-editorial-charcoal">Silver Menu</h3>
+                  <span class="font-medium text-editorial-charcoal">₹400 / plate</span>
+                </div>
+                <p class="mt-2 text-xs font-light leading-relaxed text-editorial-taupe">
+                  2 welcome drinks, 2 starters, 1 live chaat counter, 3 mains, dal fry/tadka, veg biryani, assorted rotis/naan, raita &amp; 2 desserts.
+                </p>
+                <span class="mt-4 block text-[11px] font-normal text-editorial-gold">Click to view full dish list ↗</span>
+              </button>
+
+              <button type="button" data-catering-menu="gold" class="group rounded-2xl border border-editorial-stone bg-editorial-white p-5 text-left shadow-sm transition hover:border-editorial-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-editorial-gold">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="font-serif text-2xl font-normal text-editorial-charcoal">Gold Menu</h3>
+                  <span class="font-medium text-editorial-charcoal">₹500 / plate</span>
+                </div>
+                <p class="mt-2 text-xs font-light leading-relaxed text-editorial-taupe">
+                  Mocktail bar, 3 starters, 2 live counters (chaat + Chinese/pasta), 3 gourmet mains, dal makhani, dum biryani, live tawa breads &amp; 2 sweets + ice cream.
+                </p>
+                <span class="mt-4 block text-[11px] font-normal text-editorial-gold">Click to view full dish list ↗</span>
+              </button>
+
+              <button type="button" data-catering-menu="platinum" class="group rounded-2xl border border-editorial-stone bg-editorial-white p-5 text-left shadow-sm transition hover:border-editorial-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-editorial-gold">
+                <div class="flex items-baseline justify-between">
+                  <h3 class="font-serif text-2xl font-normal text-editorial-charcoal">Platinum Menu</h3>
+                  <span class="font-medium text-editorial-charcoal">₹600 / plate</span>
+                </div>
+                <p class="mt-2 text-xs font-light leading-relaxed text-editorial-taupe">
+                  Royal welcome mocktails, 4 starters, 3 live culinary stations, 4 signature mains, dal makhani, saffron pulao, assorted breads, 3 desserts &amp; paan counter.
+                </p>
+                <span class="mt-4 block text-[11px] font-normal text-editorial-gold">Click to view full dish list ↗</span>
+              </button>
+            </div>
+
+            <button type="button" data-catering-menu="breakfast" class="group mt-4 w-full rounded-2xl border border-editorial-stone bg-editorial-white p-5 text-left shadow-sm transition hover:border-editorial-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-editorial-gold">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-serif text-xl font-normal text-editorial-charcoal">Morning Vidhi &amp; Haldi Breakfast Combos</h3>
+                <span class="font-medium text-editorial-charcoal">₹150 / plate (Tea &amp; Coffee Complementary)</span>
+              </div>
+              <p class="mt-1.5 text-xs font-light leading-relaxed text-editorial-taupe">
+                Five breakfast combinations for daytime rituals.
+              </p>
+              <span class="mt-4 block text-[11px] font-normal text-editorial-gold">Click to view full dish list ↗</span>
+            </button>
+
+            <button type="button" data-catering-menu="extras" class="group mt-4 w-full rounded-2xl border border-editorial-stone bg-editorial-white p-5 text-left shadow-sm transition hover:border-editorial-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-editorial-gold">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <h3 class="font-serif text-xl font-normal text-editorial-charcoal">Extra Items &amp; Live Food Counters</h3>
+                <span class="font-medium text-editorial-charcoal">₹25 – ₹125 / plate</span>
+              </div>
+              <p class="mt-1.5 text-xs font-light leading-relaxed text-editorial-taupe">
+                À la carte breakfast items and live food counters.
+              </p>
+              <span class="mt-4 block text-[11px] font-normal text-editorial-gold">Click to view full dish list ↗</span>
+            </button>
+          </div>
+
+          <!-- 4. Interactive Event Cost Estimator -->
+          <div class="reveal-on-scroll rounded-2xl border border-editorial-charcoal/20 bg-editorial-white p-5 shadow-sm sm:p-9">
+            <p class="text-xs uppercase tracking-[0.2em] text-editorial-gold">Instant Budget Planner</p>
+            <h2 class="mt-1 font-serif text-3xl font-normal text-editorial-charcoal">
+              Interactive Event Cost Estimator
+            </h2>
+            <p class="mt-2 text-xs font-light text-editorial-taupe">
+              Adjust your expected guest count and catering tier to calculate an instant estimate for Deshmukh Farms.
+            </p>
+
+            <div class="mt-6 space-y-6">
+              <div>
+                <div class="flex items-center justify-between text-sm">
+                  <label for="estGuests" class="font-normal text-editorial-charcoal">Expected Guest Count</label>
+                  <span id="estGuestsLabel" class="font-medium text-editorial-charcoal">500 Guests</span>
+                </div>
+                <input id="estGuests"
+                       type="range"
+                       min="150"
+                       max="1400"
+                       step="50"
+                       value="500"
+                       class="mt-2 w-full accent-editorial-charcoal cursor-pointer" />
+                <div class="mt-1 flex justify-between text-[11px] font-light text-editorial-taupe">
+                  <span>150 Guests</span>
+                  <span>800 Seated</span>
+                  <span>1,400 Floating</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="estCatering" class="block text-xs font-normal text-editorial-charcoal">Catering Tier</label>
+                  <select id="estCatering" class="editorial-input mt-1.5">
+                    <option value="0">No Catering (Ground &amp; Decor Only)</option>
+                    <option value="150">Morning Vidhi &amp; Haldi Breakfast — ₹150 / plate</option>
+                    <option value="350">Classic Pure Veg — ₹350 / plate</option>
+                    <option value="400" selected>Silver Pure Veg — ₹400 / plate</option>
+                    <option value="500">Gold Pure Veg — ₹500 / plate</option>
+                    <option value="600">Platinum Pure Veg — ₹600 / plate</option>
+                    <option value="25">Extra Items &amp; Live Food Counters — from ₹25 / plate</option>
+                  </select>
+                </div>
+
+                <div class="flex flex-col justify-end space-y-2.5 pb-1 text-xs font-light text-editorial-charcoal">
+                  <label class="flex min-h-[44px] items-center gap-2.5 cursor-pointer">
+                    <input id="estGround" type="checkbox" checked class="h-4 w-4 accent-editorial-charcoal" />
+                    <span>Include Ground Rent (₹60,000)</span>
+                  </label>
+                  <label class="flex min-h-[44px] items-center gap-2.5 cursor-pointer">
+                    <input id="estDecor" type="checkbox" checked class="h-4 w-4 accent-editorial-charcoal" />
+                    <span>Include Full Theme Decor (₹1,00,000)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Calculated Breakdown Box -->
+              <div class="border-t border-editorial-stone pt-5">
+                <div class="space-y-1.5 text-xs font-light text-editorial-taupe">
+                  <div class="flex justify-between">
+                    <span>Ground Rent &amp; Decor</span>
+                    <span id="estFixedTotal" class="text-editorial-charcoal">₹1,60,000</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span id="estCateringDesc">Catering (500 plates &times; ₹400)</span>
+                    <span id="estCateringTotal" class="text-editorial-charcoal">₹2,00,000</span>
+                  </div>
+                </div>
+                <div class="mt-4 flex items-baseline justify-between border-t border-editorial-stone pt-4">
+                  <span class="text-sm font-normal text-editorial-charcoal">Estimated Package Total</span>
+                  <span id="estGrandTotal" class="font-serif text-3xl font-medium text-editorial-charcoal">₹3,60,000/-</span>
+                </div>
+              </div>
+
+              <button id="sendEstimateBtn" type="button" class="btn-editorial-solid w-full">
+                Send This Estimate on WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <!-- 5. Booking Policies -->
+          <div class="reveal-on-scroll rounded-2xl border border-editorial-stone bg-editorial-ivory p-5 text-xs font-light leading-6 text-editorial-taupe sm:p-6">
+            <h3 class="font-serif text-xl font-normal text-editorial-charcoal">Booking Policies &amp; Venue Timings</h3>
+            <p class="mt-3">
+              Standard evening event timing:
+              <strong class="font-normal text-editorial-charcoal">7:00 PM to 12:00 AM</strong>
+              (sound/DJ follows local municipal guidelines).
+            </p>
+            <h4 class="mt-5 font-serif text-lg font-normal text-editorial-charcoal">Important Booking Notes (*NOTE)</h4>
+            <ol class="mt-2 list-decimal space-y-2 pl-5 marker:text-editorial-gold">
+              <li>Full billing amount must be paid 15 days before the date of the event.</li>
+              <li>No refund will be issued if the order is canceled.</li>
+              <li>18% GST is applicable extra as per government rules.</li>
+              <li>Any change in the schedule of the decided event must be informed to us at least 4 days before the event date.</li>
+              <li>Up to 10% extra food/plates (as per order) will be arranged on the present day of the event, if demanded on the day of the event.</li>
+              <li>All rights reserved with OM SAI RAM EVENT COMPANY.</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Right Column: Stacked Rounded Editorial Venue Photographs -->
+        <div class="space-y-8 lg:col-span-5">
+          <div class="reveal-on-scroll stagger-1 photo-frame">
+            <img data-venue-photo="158831.png"
+                 src="./images/client-photo-01.png"
+                 onerror="applyFallback(this, './158831.png')"
+                 alt="Aerial evening overview of Deshmukh Farms lawn"
+                 class="h-[340px] w-full object-cover" />
+          </div>
+          <div class="reveal-on-scroll stagger-2 photo-frame">
+            <img data-venue-photo="158836.png"
+                 src="./images/client-photo-04.jpg"
+                 onerror="applyFallback(this, './158836.png')"
+                 alt="Traditional carved white Vidhi Mandap"
+                 class="h-[340px] w-full object-cover" />
+          </div>
+          <div class="reveal-on-scroll stagger-3 photo-frame">
+            <img data-venue-photo="158834.png"
+                 src="./images/client-photo-09.jpg"
+                 onerror="applyFallback(this, './158834.png')"
+                 alt="Royal elephant buffet counter and draped pavilion"
+                 class="h-[340px] w-full object-cover" />
+          </div>
+          <div class="reveal-on-scroll stagger-4 photo-frame">
+            <img data-venue-photo="158835.png"
+                 src="./images/client-photo-10.jpg"
+                 onerror="applyFallback(this, './158835.png')"
+                 alt="Golden chafing dishes and catering corridor"
+                 class="h-[340px] w-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIEW 4: DEDICATED PORTFOLIO / GALLERY PAGE ==================== -->
+  <section id="view-gallery" class="page-view">
+    <div class="mx-auto max-w-[1380px] px-5 pb-20 pt-10 sm:px-10 sm:pb-24 sm:pt-20 lg:px-14">
+      <div class="reveal-on-scroll flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-editorial-gold">Visual Archive</p>
+          <h1 class="mt-2 font-serif text-3xl font-light tracking-tight text-editorial-charcoal sm:text-5xl md:text-6xl">
+            Portfolio
+          </h1>
+        </div>
+        <p class="text-xs font-light text-editorial-taupe">
+          Click any photograph to view full screen.
+        </p>
+      </div>
+
+      <!-- Asymmetric Editorial Masonry Grid with Smooth Rounded Corners (All 11 Venue Photos) -->
+      <div class="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-12">
+        <button type="button"
+                data-lightbox-key="158831.png"
+                data-lightbox-caption="Aerial Evening View of Deshmukh Farms Grand Lawn, Canopy &amp; Stage"
+                class="reveal-on-scroll stagger-1 lightbox-trigger photo-frame group relative text-left lg:col-span-7 focus:outline-none">
+          <img data-venue-photo="158831.png"
+               src="./images/client-photo-01.png"
+               onerror="applyFallback(this, './158831.png')"
+               alt="Aerial evening overview of Deshmukh Farms"
+               class="h-[340px] w-full object-cover sm:h-[400px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158832.png"
+                data-lightbox-caption="Illuminated Welcome Deshmukh Farm Archway"
+                class="reveal-on-scroll stagger-2 lightbox-trigger photo-frame group relative text-left lg:col-span-5 focus:outline-none">
+          <img data-venue-photo="158832.png"
+               src="./images/client-photo-02.png"
+               onerror="applyFallback(this, './158832.png')"
+               alt="Welcome Deshmukh Farm royal entrance gate"
+               class="h-[340px] w-full object-cover sm:h-[400px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158846.jpg"
+                data-lightbox-caption="Royal Palace Wedding Stage &amp; Raja-Rani VIP Sofa"
+                class="reveal-on-scroll stagger-1 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="158846.jpg"
+               src="./images/client-photo-07.webp"
+               onerror="applyFallback(this, './158846.jpg')"
+               alt="Royal palace wedding stage and Raja-Rani sofa"
+               class="h-[320px] w-full object-cover sm:h-[350px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158836.png"
+                data-lightbox-caption="Traditional Carved White Vidhi Mandap with Floral Garland"
+                class="reveal-on-scroll stagger-2 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="158836.png"
+               src="./images/client-photo-04.jpg"
+               onerror="applyFallback(this, './158836.png')"
+               alt="Traditional carved white Vidhi Mandap"
+               class="h-[320px] w-full object-cover sm:h-[350px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158849.jpg"
+                data-lightbox-caption="Draped Chandelier Pavilion &amp; Floral Archway"
+                class="reveal-on-scroll stagger-3 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="158849.jpg"
+               src="./images/client-photo-05.jpg"
+               onerror="applyFallback(this, './158849.jpg')"
+               alt="Draped chandelier pavilion and seating"
+               class="h-[320px] w-full object-cover sm:h-[350px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158855.png"
+                data-lightbox-caption="Golden Marigold Entryway Tunnel &amp; Canopy Lights"
+                class="reveal-on-scroll stagger-1 lightbox-trigger photo-frame group relative text-left lg:col-span-6 focus:outline-none">
+          <img data-venue-photo="158855.png"
+               src="./images/client-photo-03.png"
+               onerror="applyFallback(this, './158855.png')"
+               alt="Golden marigold entryway tunnel"
+               class="h-[340px] w-full object-cover sm:h-[380px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158852.jpg"
+                data-lightbox-caption="Fairy-Lit Garden Walkway &amp; Floral Arches"
+                class="reveal-on-scroll stagger-2 lightbox-trigger photo-frame group relative text-left lg:col-span-6 focus:outline-none">
+          <img data-venue-photo="158852.jpg"
+               src="./images/client-photo-06.jpg"
+               onerror="applyFallback(this, './158852.jpg')"
+               alt="Fairy-lit garden walkway and floral arches"
+               class="h-[340px] w-full object-cover sm:h-[380px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158833.png"
+                data-lightbox-caption="Illuminated Draped Canopy &amp; Banquet Dining Tables"
+                class="reveal-on-scroll stagger-1 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="158833.png"
+               src="./images/client-photo-08.jpg"
+               onerror="applyFallback(this, './158833.png')"
+               alt="Illuminated draped canopy and banquet tables"
+               class="h-[310px] w-full object-cover sm:h-[340px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158834.png"
+                data-lightbox-caption="Royal Elephant Buffet Counter &amp; Live Chafing Station"
+                class="reveal-on-scroll stagger-2 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="158834.png"
+               src="./images/client-photo-09.jpg"
+               onerror="applyFallback(this, './158834.png')"
+               alt="Royal elephant buffet counter"
+               class="h-[310px] w-full object-cover sm:h-[340px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="158835.png"
+                data-lightbox-caption="Golden Chafing Dishes &amp; Illuminated Catering Corridor"
+                class="reveal-on-scroll stagger-3 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="158835.png"
+               src="./images/client-photo-10.jpg"
+               onerror="applyFallback(this, './158835.png')"
+               alt="Golden chafing dishes and catering corridor"
+               class="h-[310px] w-full object-cover sm:h-[340px]" />
+        </button>
+
+        <button type="button"
+                data-lightbox-key="client-photo-11.jpg"
+                data-lightbox-caption="Wedding Celebration Detail — Deshmukh Farms"
+                class="reveal-on-scroll stagger-1 lightbox-trigger photo-frame group relative text-left lg:col-span-4 focus:outline-none">
+          <img data-venue-photo="client-photo-11.jpg"
+               src="./images/client-photo-11.jpg"
+               alt="Wedding celebration detail at Deshmukh Farms"
+               class="h-[310px] w-full object-cover sm:h-[340px]" />
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHARED CONTACT US SPLIT SECTION ==================== -->
+  <section id="contact" class="border-t border-editorial-stone bg-editorial-ivory py-20 lg:py-28">
+    <div class="mx-auto max-w-[1380px] px-5 sm:px-10 lg:px-14">
+      <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <!-- Left Column: Contact Us Form with Slow-Rotating 6-Point Starburst Icon -->
+        <div class="reveal-on-scroll lg:col-span-5">
+          <div class="flex items-start justify-between">
+            <div>
+              <h2 class="font-serif text-3xl font-light tracking-tight text-editorial-charcoal sm:text-5xl">
+                Contact Us
+              </h2>
+              <p class="mt-3 max-w-sm text-sm font-light leading-relaxed text-editorial-taupe">
+                Have a question or want to book a venue tour? Reach out to Abhishesh Singh (<strong class="font-normal text-editorial-charcoal">+91 91392 98120</strong>) or Prathmesh Singh (<strong class="font-normal text-editorial-charcoal">+91 90044 31892</strong>).
+              </p>
+              <p class="mt-3 text-sm font-light text-editorial-taupe">
+                Email: <a href="mailto:deshmukhfarmosr@gmail.com" class="text-editorial-charcoal underline underline-offset-4">deshmukhfarmosr@gmail.com</a>
+                <span class="block">Also: omsairameventcompany@gmail.com</span>
+              </p>
+            </div>
+
+            <!-- Decorative 6-Point Minimal Asterisk / Starburst Icon with Gentle Rotation -->
+            <svg class="starburst-rotate mt-1 mr-1 h-4 w-4 shrink-0 text-editorial-charcoal sm:mr-0 sm:h-7 sm:w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+              <path stroke-linecap="round" d="M12 2v20M3.34 7l17.32 10M20.66 7L3.34 17" />
+            </svg>
+          </div>
+
+          <form id="contactUsForm" class="mt-8 space-y-5">
+            <div>
+              <label for="cFirstName" class="block text-xs font-normal text-editorial-charcoal">
+                First name <span class="text-editorial-charcoal">*</span>
+              </label>
+              <input id="cFirstName" type="text" required autocomplete="given-name" class="editorial-input mt-1.5" />
+            </div>
+
+            <div>
+              <label for="cLastName" class="block text-xs font-normal text-editorial-charcoal">
+                Last name <span class="text-editorial-charcoal">*</span>
+              </label>
+              <input id="cLastName" type="text" required autocomplete="family-name" class="editorial-input mt-1.5" />
+            </div>
+
+            <div>
+              <label for="cEmail" class="block text-xs font-normal text-editorial-charcoal">
+                Email <span class="text-editorial-charcoal">*</span>
+              </label>
+              <input id="cEmail" type="email" required autocomplete="email" class="editorial-input mt-1.5" />
+            </div>
+
+            <div>
+              <label for="cPhoneDate" class="block text-xs font-normal text-editorial-charcoal">
+                Phone <span class="text-editorial-charcoal">*</span>
+              </label>
+              <div class="mt-1.5 flex items-center rounded-lg border border-[#C8C3B8] bg-editorial-white px-3 focus-within:border-editorial-charcoal">
+                <svg class="mr-2.5 h-4 w-4 shrink-0 text-editorial-taupe" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18" />
+                </svg>
+                <input id="cPhoneDate"
+                       type="tel"
+                       required
+                       placeholder="+91 98XXXXXXXX"
+                       class="w-full bg-transparent py-2.5 text-sm font-light text-editorial-charcoal focus:outline-none" />
+              </div>
+            </div>
+
+            <div>
+              <label for="cMessage" class="block text-xs font-normal text-editorial-charcoal">
+                Message <span class="text-editorial-charcoal">*</span>
+              </label>
+              <textarea id="cMessage"
+                        required
+                        rows="3"
+                        placeholder="Share your preferred wedding date, guest count, or package questions..."
+                        class="editorial-input mt-1.5 resize-y"></textarea>
+            </div>
+
+            <div class="pt-1">
+              <button type="submit" class="btn-editorial-solid w-full disabled:cursor-not-allowed disabled:opacity-60">
+                Submit
+              </button>
+            </div>
+
+            <a href="https://wa.me/919139298120?text=Hello%20Deshmukh%20Farms%2C%20I%20would%20like%20to%20inquire%20about%20booking%20the%20venue."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn-whatsapp w-full">
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.2 11.6a8.4 8.4 0 0 1-12.4 7.3L3 20l1.2-4.6a8.4 8.4 0 1 1 16-3.8Z" />
+                <path d="M8.2 7.8c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4-.1.6.4.7 1 1.3 1.7 1.7.2.1.4.1.6-.1l.6-.7c.2-.2.4-.3.7-.2l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.2-.7 1.6-.5.5-1.1.7-1.7.6-1-.2-2.2-.8-3.4-1.9-1.1-1-1.9-2.2-2.2-3.1-.3-.8 0-1.7.3-2.1Z" />
+              </svg>
+              Chat on WhatsApp
+            </a>
+
+            <div id="contactConfirmation"
+                 role="status"
+                 aria-live="polite"
+                 class="hidden rounded-lg border border-editorial-stone bg-editorial-white px-4 py-3 text-xs font-light leading-relaxed text-editorial-charcoal"></div>
+          </form>
+        </div>
+
+        <!-- Right Column: Large Vertical Rounded Portrait Editorial Wedding Photograph -->
+        <div class="reveal-on-scroll stagger-2 lg:col-span-7">
+          <div class="photo-frame">
+            <img data-venue-photo="158846.jpg"
+                 src="./images/client-photo-07.webp"
+                 onerror="applyFallback(this, './158846.jpg')"
+                 alt="Grand palace stage and floral pavilion portrait at Deshmukh Farms"
+                 class="h-[240px] w-full object-cover sm:h-[420px] lg:h-[640px]" />
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-on-scroll mt-12">
+        <div class="overflow-hidden rounded-2xl border border-editorial-stone">
+          <iframe
+            title="Satellite map of Deshmukh Farms"
+            src="https://maps.google.com/maps?q=Deshmukh%20Farms%2C%2090%20Ft.%20Road%2C%20Virar%20%E2%80%93%20Nallasopara%20Link%20Road%2C%20Near%20Mohak%20City%2C%20Pragati%20Nagar%2C%20Nallasopara%20East%2C%20Palghar%20401209&t=k&z=16&output=embed"
+            width="100%"
+            height="400"
+            style="border:0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <a href="https://maps.google.com/?q=Deshmukh%20Farms%2C%2090%20Ft.%20Road%2C%20Virar%20%E2%80%93%20Nallasopara%20Link%20Road%2C%20Near%20Mohak%20City%2C%20Pragati%20Nagar%2C%20Nallasopara%20East%2C%20Palghar%20401209"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="mt-4 inline-block text-sm font-light text-editorial-charcoal underline underline-offset-4">
+          Open in Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHARED TWO-ROW EDITORIAL FOOTER ==================== -->
+  <footer class="border-t border-editorial-stone bg-editorial-ivory py-16 lg:py-24">
+    <div class="mx-auto max-w-[1380px] px-5 sm:px-10 lg:px-14">
+      <!-- Top Row: Brand Name and Tagline -->
+      <div class="max-w-2xl">
+        <p class="font-serif text-4xl font-light tracking-tight text-editorial-charcoal sm:text-5xl">
+          Deshmukh Farms
+        </p>
+        <p class="mt-3 text-xs font-normal uppercase tracking-[0.18em] text-editorial-taupe">
+          Managed by Om Sai Ram Event Company &amp; Shree Event Planners
+        </p>
+        <p class="mt-2 font-serif text-lg italic text-editorial-taupe">
+          &ldquo;Not only an event company, but part of your day memoire.&rdquo;
+        </p>
+      </div>
+
+      <!-- Bottom Row: Direct Contacts & Address | Quick Links & Copyright -->
+      <div class="mt-16 grid grid-cols-1 gap-10 border-t border-editorial-stone pt-12 text-xs font-light leading-6 text-editorial-taupe sm:grid-cols-2 lg:grid-cols-12">
+        <div class="space-y-3 lg:col-span-6">
+          <p class="text-editorial-charcoal">
+            <strong class="font-normal">Abhishesh Singh:</strong> +91 91392 98120 / +91 79775 82022<br />
+            <strong class="font-normal">Prathmesh Singh:</strong> +91 90044 31892<br />
+            <strong class="font-normal">Email:</strong> deshmukhfarmosr@gmail.com<br />
+            <strong class="font-normal">Also:</strong> omsairameventcompany@gmail.com
+          </p>
+          <p>
+            Deshmukh Farm, 90 Ft. Road, Virar – Nallasopara Link Road,<br />
+            Near Mohak City, Pragati Nagar, Nallasopara (E), Palghar – 401209
+          </p>
+        </div>
+
+        <div class="flex flex-col justify-between lg:col-span-6">
+          <div class="space-y-1.5">
+            <p class="text-editorial-charcoal font-normal">Quick Links &amp; Timings</p>
+            <div class="flex flex-wrap gap-x-5 gap-y-1">
+              <button type="button" data-route="home" class="route-link underline underline-offset-4 hover:text-editorial-charcoal">Home</button>
+              <button type="button" data-route="about" class="route-link underline underline-offset-4 hover:text-editorial-charcoal">About</button>
+              <button type="button" data-route="services" class="route-link underline underline-offset-4 hover:text-editorial-charcoal">Services</button>
+              <button type="button" data-route="gallery" class="route-link underline underline-offset-4 hover:text-editorial-charcoal">Gallery</button>
+              <a href="https://maps.google.com/?q=Deshmukh+Farm+90+Ft+Road+Virar+Nallasopara+Link+Road+Pragati+Nagar+Nallasopara+East"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="underline underline-offset-4 transition hover:text-editorial-charcoal">
+                Google Maps
+              </a>
+            </div>
+            <p class="pt-1">Evening Event Hours: 7:00 PM – 12:00 AM &bull; Pure Veg Catering &amp; Turnkey Decor</p>
+          </div>
+
+          <p class="mt-6 text-[11px] text-editorial-taupe">
+            &copy; 2026 Deshmukh Farms &bull; Om Sai Ram Event Company &amp; Shree Event Planners.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CATERING MENU MODAL ==================== -->
+  <div id="cateringMenuModal"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="cateringMenuTitle"
+       class="fixed inset-0 z-50 hidden items-end justify-center overflow-y-auto overscroll-y-contain bg-editorial-charcoal/60 p-0 backdrop-blur-sm sm:items-center sm:p-6">
+    <div class="relative flex max-h-[92vh] max-h-[92dvh] w-full flex-col overflow-hidden rounded-t-2xl border border-editorial-stone bg-editorial-ivory shadow-2xl sm:max-w-3xl sm:rounded-2xl">
+      <div class="flex items-start justify-between gap-4 border-b border-editorial-stone px-5 py-4 sm:gap-6 sm:px-8 sm:py-5">
+        <div>
+          <p class="text-xs uppercase tracking-[0.2em] text-editorial-gold">Pure Veg Royal Catering</p>
+          <h2 id="cateringMenuTitle" class="mt-1 font-serif text-3xl font-normal text-editorial-charcoal sm:text-4xl"></h2>
+          <p id="cateringMenuPrice" class="mt-1 text-sm font-medium text-editorial-charcoal"></p>
+        </div>
+        <button id="cateringMenuClose"
+                type="button"
+                aria-label="Close catering menu"
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-editorial-stone text-2xl font-light text-editorial-charcoal transition hover:bg-editorial-charcoal hover:text-editorial-ivory">
+          &times;
+        </button>
+      </div>
+      <div id="cateringMenuContent" class="min-h-0 overflow-y-auto overscroll-y-contain scroll-smooth px-5 sm:px-8"></div>
+      <div class="border-t border-editorial-stone bg-editorial-ivory px-5 py-4 sm:px-8">
+        <button id="cateringMenuSelect"
+                type="button"
+                class="btn-editorial-solid w-full">
+          Select This Menu in Estimator
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FULL-SCREEN LIGHTBOX MODAL ==================== -->
+  <div id="lightboxModal"
+       role="dialog"
+       aria-modal="true"
+       aria-label="Gallery Lightbox"
+       class="fixed inset-0 z-50 hidden items-start justify-center overflow-y-auto overscroll-y-contain bg-editorial-charcoal/95 p-5 backdrop-blur-sm scroll-smooth sm:items-center sm:p-10">
+    <button id="lightboxClose"
+            type="button"
+            aria-label="Close Lightbox"
+            class="absolute right-5 top-5 flex h-11 w-11 items-center justify-center rounded-full border border-white/25 text-2xl font-light text-white transition hover:bg-white hover:text-editorial-charcoal sm:right-6 sm:top-6">
+      &times;
+    </button>
+    <div class="my-auto w-full max-w-5xl text-center">
+      <img id="lightboxImg"
+           src=""
+           alt="Deshmukh Farms full resolution preview"
+           class="mx-auto max-h-[72vh] w-auto rounded-2xl object-contain shadow-2xl sm:max-h-[78vh]" />
+      <p id="lightboxText" class="mt-4 text-xs font-light tracking-wider text-editorial-ivory/90"></p>
+    </div>
+  </div>
+
+  <!-- ==================== VANILLA JAVASCRIPT CONTROLLER ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 0. IntersectionObserver Scroll-Triggered Stagger Reveals
+      const revealElements = document.querySelectorAll('.reveal-on-scroll');
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      );
+      revealElements.forEach((el) => revealObserver.observe(el));
+
+      // Continuous Subtle Scroll Parallax on Panoramic Banners
+      const parallaxImages = document.querySelectorAll('.parallax-img');
+      function updateParallax() {
+        const viewportH = window.innerHeight;
+        parallaxImages.forEach((img) => {
+          const rect = img.parentElement.getBoundingClientRect();
+          if (rect.bottom > 0 && rect.top < viewportH) {
+            const progress = (viewportH - rect.top) / (viewportH + rect.height);
+            const translateY = (progress - 0.5) * 46;
+            img.style.transform = `translate3d(0, ${translateY.toFixed(1)}px, 0) scale(1.04)`;
+          }
+        });
+      }
+      window.addEventListener('scroll', updateParallax, { passive: true });
+      updateParallax();
+
+      // 1. Multi-Page View Router (Home, About, Services, Gallery)
+      const views = {
+        home: document.getElementById('view-home'),
+        about: document.getElementById('view-about'),
+        services: document.getElementById('view-services'),
+        gallery: document.getElementById('view-gallery')
+      };
+
+      const navButtons = document.querySelectorAll('.nav-item[data-route]');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      function switchRoute(routeName, scrollToTop = true) {
+        if (!views[routeName]) return;
+
+        Object.entries(views).forEach(([key, section]) => {
+          if (key === routeName) {
+            section.style.display = 'block';
+            requestAnimationFrame(() => {
+              section.classList.add('active');
+              section.querySelectorAll('.reveal-on-scroll').forEach((el) => revealObserver.observe(el));
+              updateParallax();
+            });
+          } else {
+            section.classList.remove('active');
+            section.style.display = 'none';
+          }
+        });
+
+        navButtons.forEach((btn) => {
+          btn.classList.toggle('active-nav', btn.dataset.route === routeName);
+        });
+
+        closeMobileMenu();
+
+        if (scrollToTop) {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }
+
+      document.querySelectorAll('.route-link').forEach((btn) => {
+        btn.addEventListener('click', () => switchRoute(btn.dataset.route, true));
+      });
+
+      document.querySelectorAll('.scroll-contact-link').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          closeMobileMenu();
+          const contactEl = document.getElementById('contact');
+          if (contactEl) {
+            contactEl.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      mobileMenuBtn.addEventListener('click', () => {
+        const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+        mobileMenu.classList.toggle('hidden', isExpanded);
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      });
+
+      // 3. Home Gallery Horizontal Carousel Drag-to-Scroll
+      const galleryTrack = document.getElementById('galleryTrack');
+      if (galleryTrack) {
+        document.getElementById('galleryPrevBtn').addEventListener('click', () => {
+          galleryTrack.scrollBy({ left: -420, behavior: 'smooth' });
+        });
+        document.getElementById('galleryNextBtn').addEventListener('click', () => {
+          galleryTrack.scrollBy({ left: 420, behavior: 'smooth' });
+        });
+
+        let isDown = false;
+        let startX = 0;
+        let scrollLeftStart = 0;
+
+        galleryTrack.addEventListener('mousedown', (e) => {
+          isDown = true;
+          startX = e.pageX - galleryTrack.offsetLeft;
+          scrollLeftStart = galleryTrack.scrollLeft;
+        });
+        galleryTrack.addEventListener('mouseleave', () => { isDown = false; });
+        galleryTrack.addEventListener('mouseup', () => { isDown = false; });
+        galleryTrack.addEventListener('mousemove', (e) => {
+          if (!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - galleryTrack.offsetLeft;
+          const walk = (x - startX) * 1.4;
+          galleryTrack.scrollLeft = scrollLeftStart - walk;
+        });
+      }
+
+      // 4. Full-Screen Lightbox Modal
+      const lightboxModal = document.getElementById('lightboxModal');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxText = document.getElementById('lightboxText');
+      const lightboxClose = document.getElementById('lightboxClose');
+
+      document.querySelectorAll('.lightbox-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const innerImg = trigger.querySelector('img');
+          lightboxImg.src = innerImg ? innerImg.currentSrc || innerImg.src : '';
+          lightboxText.textContent = trigger.dataset.lightboxCaption || '';
+          lightboxModal.classList.remove('hidden');
+          lightboxModal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      function closeLightbox() {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+        lightboxImg.src = '';
+        document.body.style.overflow = '';
+      }
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) {
+          closeLightbox();
+        }
+      });
+
+      // 5. Interactive Wedding Cost Estimator (Services Page)
+      const estGuests = document.getElementById('estGuests');
+      const estGuestsLabel = document.getElementById('estGuestsLabel');
+      const estCatering = document.getElementById('estCatering');
+      const estGround = document.getElementById('estGround');
+      const estDecor = document.getElementById('estDecor');
+      const estFixedTotal = document.getElementById('estFixedTotal');
+      const estCateringDesc = document.getElementById('estCateringDesc');
+      const estCateringTotal = document.getElementById('estCateringTotal');
+      const estGrandTotal = document.getElementById('estGrandTotal');
+      const sendEstimateBtn = document.getElementById('sendEstimateBtn');
+      const cateringMenuModal = document.getElementById('cateringMenuModal');
+      const cateringMenuTitle = document.getElementById('cateringMenuTitle');
+      const cateringMenuPrice = document.getElementById('cateringMenuPrice');
+      const cateringMenuContent = document.getElementById('cateringMenuContent');
+      const cateringMenuClose = document.getElementById('cateringMenuClose');
+      const cateringMenuSelect = document.getElementById('cateringMenuSelect');
+
+      const cateringMenus = {
+        classic: {
+          title: 'Classic Menu',
+          price: '₹350 / plate',
+          estimatorValue: '350',
+          sections: [
+            { heading: 'Welcome Drink (Any 2 Type)', items: ['Choice of 2 Welcome Drinks'] },
+            { heading: 'Starter (Any 2 Type)', items: ['Choice of 2 Starters'] },
+            { heading: 'Sweet (Any 1 Type)', items: ['Gulab Jamun', 'Jalebi', 'Basundi'] },
+            { heading: 'Vegetable (Any 2 Type)', items: ['Mutter Paneer', 'Paneer Tikka Masala', 'Tawa Mehfil', 'Veg Kolhapuri', 'Mix Veg', 'etc.'] },
+            { heading: 'Puri (Any 1 Type)', items: ['Palak Puri', 'Sada Puri', 'Masala Puri', 'Chapati'] },
+            { heading: 'Rice (Any 1 Type)', items: ['Jeera Rice', 'Green Peas Pulav', 'Masala Bath'] },
+            { heading: 'Dal (Any 1 Type)', items: ['Dal Fry', 'Dal Tadka', 'Dal Makhani'] },
+            { heading: 'Salad', items: ['Mix Salad', 'Papad', 'Raita', 'Chutney', 'etc.'] },
+            { heading: 'Ice Cream', items: ['Included'] }
+          ]
+        },
+        silver: {
+          title: 'Silver Menu',
+          price: '₹400 / plate',
+          estimatorValue: '400',
+          sections: [
+            { heading: '1. Welcome Drink & Soft Drinks', items: ['Sharbat', 'Cold Drinks'] },
+            { heading: '2. Starters (Any 2)', items: ['Hara Bhara Kabab', 'Veg Cutlet', 'Cheese Corn Kastha', 'Cheese Corn Ball', 'Dry Manchurian', 'Veg Lollipop'] },
+            { heading: '3. Sweet (Any 1)', items: ['Gulab Jamun', 'Plain Basundi', 'Jalebi', 'Shrikhand', 'Pineapple Halwa', 'Dudhi Halwa'] },
+            { heading: '4. Farsan (Any 1)', items: ['Hara Bhara Kabab', 'Veg Cutlet', 'Mix Bhajiya', 'Veg Roll', 'Mini Vada', 'Khaman Dhokla', 'Kothimbir Vadi'] },
+            { heading: '5. Puri / Roti (Any 2)', items: ['Puri', 'Palak Puri', 'Missi Roti', 'Phulka Roti', 'Rumali Roti', 'Tandoori Roti', 'Tawa Paratha', 'Butter Naan'] },
+            {
+              heading: '6. Sabji (Any 2)',
+              subsections: [
+                { heading: 'Vegetable Sabji (Any 1)', items: ['Veg Kolhapuri', 'Bhindi Fry', 'Tawa Mehfil', 'Punjabi Chole', 'Green Gujarat', 'Aloo Jeera', 'Aloo Mutter'] },
+                { heading: 'Paneer Sabji (Any 1)', items: ['Paneer Tikka', 'Mutter Paneer', 'Palak Paneer', 'Paneer Pasanda'] }
+              ]
+            },
+            { heading: '7. Rice Plate (Any 1)', items: ['Steam Rice', 'Jeera Rice', 'Veg Pulav', 'Peas Pulav'] },
+            { heading: '8. Dal (Any 1)', items: ['Dal Tadka', 'Dal Fry', 'Gujarati Kadhi', 'Punjabi Kadhi', 'Dal Makhani', 'Mix Dal'] },
+            { heading: '9. Salad', items: ['Green Salad'] },
+            { heading: '10. Ice Cream (Any 1)', items: ['Kesar Pista Plain', 'Vanilla', 'Strawberry'] },
+            { heading: '11 & 12. Accompaniments', items: ['Mineral Water Glass', 'Mukhwas'] }
+          ]
+        },
+        gold: {
+          title: 'Gold Menu',
+          price: '₹500 / plate',
+          estimatorValue: '500',
+          sections: [
+            { heading: '1. Welcome Drink — Fresh Juice & Cold Drinks (Any 2)', items: ['Watermelon', 'Pineapple', 'Fruit Punch', 'Cocktail Juice', 'Kiwi Pineapple', 'Peru Pineapple', 'Mari-Mari', 'Ganga-Jamuna', 'Cold Drinks'] },
+            { heading: '2. Starters (Any 2)', items: ['Hara Bhara Kabab', 'Cheese Corn Ball', 'Veg Roll', 'Dry Manchurian', 'Dragon Roll', 'Paneer Kurkure', 'Paneer Chilli', 'Veg Lollipop'] },
+            { heading: '3. Sweet (Any 2)', items: ['Gulab Jamun', 'Sitafal Basundi', 'Basundi', 'Jalebi + Rabdi', 'Gajar Halwa (Seasonal)', 'Moong Dal Halwa', 'Dudhi Halwa', 'Aam Ras (Seasonal)', 'Mohanthal', 'Kala Jamun', 'Malai Sandwich'] },
+            { heading: '4. Farsan (Any 2)', items: ['Hara Bhara Kabab', 'Cocktail Samosa', 'Patti Samosa', 'Veg Cutlet', 'Mix Bhajiya', 'Kothimbir Vadi', 'Mirchi Vada', 'Mini Vada', 'Dahi Vada', 'Paneer Kurkure', 'Cheese Corn Ball', 'Khaman Dhokla', 'Veg Lollipop'] },
+            {
+              heading: '5. Bread Basket',
+              subsections: [
+                { heading: 'Roti (Any 2)', items: ['Puri', 'Palak Puri', 'Phulka Roti', 'Missi Bread', 'Paratha Lachha', 'Bajri Rotla', 'Bhakri'] },
+                { heading: 'Tandoori & Rumali (Any 1)', items: ['Tandoori Roti', 'Tandoori Kulcha', 'Garlic Naan', 'Rumali Roti', 'Butter Naan'] }
+              ]
+            },
+            {
+              heading: '6. Sabji',
+              subsections: [
+                { heading: 'Vegetable Sabji (Any 2)', items: ['Bhindi Masala', 'Chana Masala', 'Veg Jalfrezi', 'Mix Veg Kolhapuri', 'Punjabi Chole', 'Aloo Mutter', 'Aloo Jeera', 'Veg Kofta', 'Tawa Mehfil', 'Veg Korma', 'Green Gujarat'] },
+                { heading: 'Paneer Sabji (Any 1)', items: ['Shahi Paneer', 'Paneer Tikka Masala', 'Paneer Butter Masala', 'Palak Paneer', 'Mutter Paneer', 'Paneer Pasanda', 'Paneer Methi Corn', 'Paneer Lababdar'] }
+              ]
+            },
+            { heading: '7. Rice (Any 2)', items: ['Steam Rice', 'Jeera Rice', 'Green Peas Pulav', 'Veg Pulav', 'Shahi Pulav', 'Veg Biryani'] },
+            { heading: '8. Dal (Any 1)', items: ['Dal Tadka', 'Dal Fry', 'Dal Makhani', 'Punjabi Kadhi', 'Gujarati Kadhi', 'Mix Dal'] },
+            { heading: '9. Salad', items: ['Green Salad', 'Boondi Raita'] },
+            { heading: '10. Ice Cream (Any 2)', items: ['Kesar Pista', 'Butterscotch', 'Vanilla', 'Strawberry', 'Kulfi'] },
+            { heading: '11. Live Counter (Any 2)', items: ['Pani Puri Counter', 'Chaat Counter', 'Dosa Counter', 'Chinese Counter', 'Fruit Counter'] },
+            { heading: '12 & 13. Accompaniments', items: ['Mineral Water Glass', 'Mukhwas'] }
+          ]
+        },
+        platinum: {
+          title: 'Platinum Menu',
+          price: '₹600 / plate',
+          estimatorValue: '600',
+          sections: [
+            { heading: '1. Welcome Drink — Fresh Juice, Cold Drinks & Mocktails (Any 3)', items: ['Watermelon', 'Pineapple', 'Kiwi Pineapple', 'Peru Pineapple', 'Fruit Punch', 'Cocktail Juice', 'Orange Blossom', 'Anarkali', 'Golden Punch', 'Shalimar', 'Mocktails', 'Cold Drinks'] },
+            { heading: '2. Starters (Any 3)', items: ['Hara Bhara Kabab', 'Cheese Corn Ball', 'Paneer Tikka', 'Paneer Chilli', 'Paneer Kurkure', 'Spring Roll', 'Paneer Lifafa', 'Cheese Coins', 'Dry Manchurian', 'Veg Finger', 'Paneer Papad Roll', 'Veg Lollipop', 'Veg Kabab Tikki'] },
+            { heading: '3. Sweet (Any 3)', items: ['Gulab Jamun', 'Kala Jamun', 'Rasgulla', 'Sitafal Basundi', 'Angoor Basundi', 'Rabdi Jalebi', 'Gajar Halwa (Seasonal)', 'Moong Dal Halwa', 'Dudhi Halwa', 'Rasmalai', 'Madhur Milan', 'Aam Ras (Seasonal)', 'Malai Sandwich', 'Traffic Jam'] },
+            { heading: '4. Farsan (Any 3)', items: ['Veg Cutlet', 'Veg Roll', 'American Roll', 'Spring Roll', 'Alu Vadi', 'Kothimbir Vadi', 'Mini Vada', 'Dahi Vada', 'Mini Samosa', 'Mix Bhajiya', 'Mirchi Vada', 'Paneer Lifafa', 'Paneer Kurkure', 'Sandwich Dhokla', 'Khaman Dhokla'] },
+            {
+              heading: '5. Bread Basket',
+              subsections: [
+                { heading: 'Wheels & Puri (Any 2)', items: ['Puri', 'Masala Puri', 'Palak Puri', 'Phulka Roti', 'Missi Roti', 'Bajri Ka Rotla', 'Bhakri', 'Tawa Paratha', 'Makai Roti'] },
+                { heading: 'Tandoori & Rumali (Any 2)', items: ['Tandoori Roti', 'Rumali Bread', 'Kulcha Roti', 'Lachha Paratha', 'Baby Naan', 'Garlic Naan'] }
+              ]
+            },
+            {
+              heading: '6. Sabji (Any 4)',
+              subsections: [
+                { heading: 'Vegetable Sabji (Any 2)', items: ['Mix Veg Kolhapuri', 'Tawa Mehfil', 'Dum Aloo', 'Aloo Mutter', 'Aloo Jeera', 'Chana Masala', 'Bhindi Masala', 'Methi Mutter Malai', 'Punjabi Chole', 'Amritsari Chana Masala', 'Green Hariyali', 'Green Gujarat', 'Surti Undhiyu', 'Crispy Bhindi', 'Veg Jalfrezi', 'Kaju Karela'] },
+                { heading: 'Paneer Sabji (Any 2)', items: ['Shahi Paneer', 'Paneer Tikka Masala', 'Palak Paneer', 'Mutter Paneer', 'Paneer Bhurji', 'Paneer Butter Masala', 'Paneer Kofta', 'Paneer Lababdar', 'Paneer Pasanda'] }
+              ]
+            },
+            { heading: '7. Rice (Any 2)', items: ['Steam Rice', 'Jeera Rice', 'Peas Mutter Pulav', 'Veg Pulav', 'Veg Biryani', 'Hyderabadi Biryani', 'Shahi Biryani', 'Mutter Paneer Pulav'] },
+            { heading: '8. Dal (Any 2)', items: ['Dal Tadka', 'Dal Fry', 'Dal Makhani', 'Gujarati Dal', 'Mix Dal', 'Gujarati Kadhi', 'Punjabi Kadhi'] },
+            { heading: '9. Salad (Any 4)', items: ['Green Salad', 'Boondi Raita', 'Mix Raita', 'Kathor Salad', 'Sweet Corn Salad', 'Pineapple Raita'] },
+            { heading: '10. Ice Cream (Any 3)', items: ['Kesar Pista', 'Butterscotch', 'Vanilla', 'Strawberry', 'Mango', 'Malai Roll', 'Rajbhog', 'Mix Dry Fruit', 'Fruit & Nut', 'American Dry Fruit'] },
+            { heading: '11. Live Counter (Any 3)', items: ['Pani Puri Counter', 'Chaat Counter', 'Dosa Counter', 'Chinese Counter', 'Pizza Counter', 'Ragda Pattice Counter', 'Delhi Chaat Counter', 'Fruit Counter'] },
+            { heading: '12 & 13. Accompaniments', items: ['Mineral Water (200ml Bottle)', 'Mukhwas'] }
+          ]
+        },
+        breakfast: {
+          title: 'Morning Vidhi & Haldi Breakfast Combos',
+          price: '₹150 / plate (Tea & Coffee Complementary)',
+          estimatorValue: '150',
+          sections: [
+            { heading: 'Combo 1 (₹150/-)', items: ['Kanda Poha with Sev, Upma, Bread Butter / Jam Bread Butter + Complementary Tea & Coffee'] },
+            { heading: 'Combo 2 (₹150/-)', items: ['Idli, Medu Vada, Dosa, Uttapam (Chutney & Sambar) + Complementary Tea & Coffee'] },
+            { heading: 'Combo 3 (₹150/-)', items: ['Kanda Poha, Upma, Potato Vada, Mix Bhajiya + Complementary Tea & Coffee'] },
+            { heading: 'Combo 4 (₹150/-)', items: ['Misal Pav, Usal Pav, Kanda Poha, Upma + Complementary Tea & Coffee'] },
+            { heading: 'Combo 5 (₹150/-)', items: ['Jalebi - Fafda (with Sambhariya), Khaman Dhokla, Masala Khakhra + Complementary Tea & Coffee'] }
+          ]
+        },
+        extras: {
+          title: 'Extra Items & Live Food Counters',
+          price: '₹25 – ₹125 / plate',
+          estimatorValue: '25',
+          sections: [
+            {
+              heading: 'Morning Breakfast Individual Items',
+              items: [
+                '1. Kanda Poha with Sev — ₹25/-',
+                '2. Upma — ₹25/-',
+                '3. Idli & Medu Vada (Chutney & Sambar) — ₹40/-',
+                '4. Potato Vada & Sabudana Vada (Any 1) — ₹35/-',
+                '5. Misal Pav & Usal Pav (Any 1) — ₹40/-',
+                '6. Jalebi & Fafda (with Sambhariya) — ₹50/-',
+                '7. Bread Butter & Jam Bread Butter — ₹35/-',
+                '8. Chole Bhature — ₹50/-'
+              ]
+            },
+            {
+              heading: 'Extra Live Food Counters',
+              items: [
+                '1. Fruit Counter (3 Items Seasonal) — ₹50/-',
+                '2. Roll Ice Cream — ₹30/-',
+                '3. Pasta Counter & Pizza Counter — ₹100/-',
+                '4. Fresh Juice (2 Types) — ₹40/-',
+                '5. Sizzler Counter — ₹100/-',
+                '6. Chaat Counter (3 Items) — ₹100/-',
+                '7. Dosa Counter (3 Items) — ₹100/-',
+                '8. Chinese Counter (3 Items) — ₹100/-',
+                '9. Mexican Counter — ₹125/-',
+                '10. Pav Bhaji & Tawa Pulav — ₹100/-',
+                '11. Paan Counter — ₹40/-',
+                '12. Soup Counter (2 Types) — ₹40/-',
+                '13. Pastry Counter (3 Types) — ₹100/-'
+              ]
+            }
+          ]
+        }
+      };
+
+      let activeCateringMenu = null;
+      let focusedCateringCard = null;
+
+      function appendMenuItems(parent, items) {
+        const itemList = document.createElement('ul');
+        itemList.className = 'mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2';
+
+        items.forEach((item) => {
+          const itemElement = document.createElement('li');
+          const rateItem = item.match(/^(\d+)\.\s*(.*?)\s+—\s+(₹.+)$/);
+
+          if (rateItem) {
+            itemElement.className = 'flex items-center justify-between gap-3 rounded-lg border border-editorial-stone bg-editorial-white px-3 py-2.5';
+
+            const description = document.createElement('span');
+            description.className = 'flex min-w-0 items-start gap-2.5';
+
+            const number = document.createElement('span');
+            number.className = 'flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-editorial-ivory text-[10px] font-medium text-editorial-gold';
+            number.textContent = rateItem[1];
+
+            const name = document.createElement('span');
+            name.className = 'text-xs font-light leading-relaxed text-editorial-taupe';
+            name.textContent = rateItem[2];
+
+            const price = document.createElement('span');
+            price.className = 'shrink-0 text-xs font-medium text-editorial-charcoal';
+            price.textContent = rateItem[3];
+
+            description.append(number, name);
+            itemElement.append(description, price);
+          } else {
+            itemElement.className = 'flex items-start gap-2 rounded-lg border border-editorial-stone bg-editorial-white px-3 py-2.5 text-xs font-light leading-relaxed text-editorial-taupe';
+
+            const marker = document.createElement('span');
+            marker.className = 'mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-editorial-gold';
+
+            const name = document.createElement('span');
+            name.textContent = item;
+
+            itemElement.append(marker, name);
+          }
+
+          itemList.appendChild(itemElement);
+        });
+
+        parent.appendChild(itemList);
+      }
+
+      function openCateringMenu(menuKey, trigger) {
+        const menu = cateringMenus[menuKey];
+        if (!menu) return;
+
+        activeCateringMenu = menu;
+        focusedCateringCard = trigger;
+        cateringMenuTitle.textContent = menu.title;
+        cateringMenuPrice.textContent = menu.price;
+        cateringMenuContent.replaceChildren();
+
+        menu.sections.forEach((section) => {
+          const sectionElement = document.createElement('section');
+          sectionElement.className = 'border-b border-editorial-stone py-4';
+          const heading = document.createElement('h3');
+          heading.className = 'font-serif text-xl font-normal text-editorial-charcoal';
+          heading.textContent = section.heading;
+          sectionElement.appendChild(heading);
+
+          if (section.items) {
+            appendMenuItems(sectionElement, section.items);
+          }
+
+          if (section.subsections) {
+            section.subsections.forEach((subsection) => {
+              const subsectionElement = document.createElement('div');
+              subsectionElement.className = 'mt-3';
+              const subsectionHeading = document.createElement('h4');
+              subsectionHeading.className = 'text-xs font-normal text-editorial-charcoal';
+              subsectionHeading.textContent = subsection.heading;
+              subsectionElement.appendChild(subsectionHeading);
+              appendMenuItems(subsectionElement, subsection.items);
+              sectionElement.appendChild(subsectionElement);
+            });
+          }
+
+          cateringMenuContent.appendChild(sectionElement);
+        });
+
+        const customizationNote = document.createElement('p');
+        customizationNote.className = 'my-4 rounded-xl border border-editorial-stone bg-editorial-ivory/80 p-4 text-xs font-light leading-relaxed text-editorial-taupe';
+        customizationNote.textContent = 'Note: The dishes listed above represent a curated overview of our signature offerings. Additional regional varieties, seasonal sweets, and custom menu combinations are available upon request—please contact Deshmukh Farms (+91 91392 98120) to tailor your wedding feast.';
+        cateringMenuContent.appendChild(customizationNote);
+
+        cateringMenuModal.classList.remove('hidden');
+        cateringMenuModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        cateringMenuClose.focus();
+      }
+
+      function closeCateringMenu() {
+        cateringMenuModal.classList.add('hidden');
+        cateringMenuModal.classList.remove('flex');
+        document.body.style.overflow = '';
+        if (focusedCateringCard) focusedCateringCard.focus();
+      }
+
+      document.querySelectorAll('[data-catering-menu]').forEach((card) => {
+        card.addEventListener('click', () => openCateringMenu(card.dataset.cateringMenu, card));
+      });
+
+      cateringMenuClose.addEventListener('click', closeCateringMenu);
+      cateringMenuModal.addEventListener('click', (event) => {
+        if (event.target === cateringMenuModal) closeCateringMenu();
+      });
+      cateringMenuSelect.addEventListener('click', () => {
+        if (!activeCateringMenu) return;
+        estCatering.value = activeCateringMenu.estimatorValue;
+        estCatering.dispatchEvent(new Event('change', { bubbles: true }));
+        closeCateringMenu();
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !cateringMenuModal.classList.contains('hidden')) {
+          closeCateringMenu();
+        }
+      });
+
+      function formatINR(num) {
+        return '₹' + num.toLocaleString('en-IN');
+      }
+
+      function updateEstimator() {
+        const guests = Number(estGuests.value);
+        const plateRate = Number(estCatering.value);
+        const groundCost = estGround.checked ? 60000 : 0;
+        const decorCost = estDecor.checked ? 100000 : 0;
+        const fixedCost = groundCost + decorCost;
+        const cateringCost = guests * plateRate;
+        const total = fixedCost + cateringCost;
+
+        estGuestsLabel.textContent = `${guests} Guests`;
+        estFixedTotal.textContent = formatINR(fixedCost);
+        estCateringDesc.textContent = plateRate > 0
+          ? plateRate === 25
+            ? `Catering (from ₹25 × ${guests} plates)`
+            : `Catering (${guests} plates × ₹${plateRate})`
+          : 'Catering (Not selected)';
+        estCateringTotal.textContent = formatINR(cateringCost);
+        estGrandTotal.textContent = `${formatINR(total)}/-`;
+      }
+
+      if (estGuests) {
+        [estGuests, estCatering, estGround, estDecor].forEach((el) => {
+          el.addEventListener('input', updateEstimator);
+          el.addEventListener('change', updateEstimator);
+        });
+        updateEstimator();
+
+        sendEstimateBtn.addEventListener('click', () => {
+          const guests = Number(estGuests.value);
+          const rateText = estCatering.options[estCatering.selectedIndex].text;
+          const summary = [
+            'Hello Deshmukh Farms (Om Sai Ram Event Company),',
+            'I used the Wedding Cost Estimator on your website:',
+            `• Guests: ${guests}`,
+            `• Ground Rent (₹60,000): ${estGround.checked ? 'Included' : 'No'}`,
+            `• Theme Decor (₹1,00,000): ${estDecor.checked ? 'Included' : 'No'}`,
+            `• Catering: ${rateText}`,
+            `• Estimated Total: ${estGrandTotal.textContent}`,
+            'Please share date availability and next steps.'
+          ].join('\n');
+          window.open(`https://wa.me/919139298120?text=${encodeURIComponent(summary)}`, '_blank', 'noopener,noreferrer');
+        });
+      }
+
+      // 6. Contact Us Form -> Web3Forms
+      const contactUsForm = document.getElementById('contactUsForm');
+      const contactConfirmation = document.getElementById('contactConfirmation');
+      const contactSubmitButton = contactUsForm.querySelector('button[type="submit"]');
+
+      contactUsForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const first = document.getElementById('cFirstName').value.trim();
+        const last = document.getElementById('cLastName').value.trim();
+        const email = document.getElementById('cEmail').value.trim();
+        const phone = document.getElementById('cPhoneDate').value.trim();
+        const message = document.getElementById('cMessage').value.trim();
+        const payload = {
+          access_key: 'b28d9e87-ac6b-4227-aaa9-123b0e37cb00',
+          subject: 'New Wedding Inquiry — Deshmukh Farms',
+          'First Name': first,
+          'Last Name': last,
+          name: `${first} ${last}`.trim(),
+          from_name: [first, last].filter(Boolean).join(' '),
+          email,
+          phone,
+          message
+        };
+
+        contactSubmitButton.disabled = true;
+        contactSubmitButton.textContent = 'Sending...';
+        contactConfirmation.classList.add('hidden');
+
+        try {
+          const response = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+          const result = await response.json();
+
+          if (!response.ok || result.success !== true) {
+            throw new Error(result.message || `Web3Forms request failed (${response.status})`);
+          }
+
+          contactUsForm.reset();
+          contactConfirmation.textContent = 'Thank you! Your inquiry has been sent to Deshmukh Farms.';
+        } catch (error) {
+          console.error('Contact form submission failed:', error);
+          const fallbackSubject = 'New Wedding Inquiry — Deshmukh Farms';
+          const fallbackBody = [
+            `First Name: ${first}`,
+            `Last Name: ${last}`,
+            `Email: ${email}`,
+            `Phone: ${phone}`,
+            '',
+            'Message:',
+            message
+          ].join('\n');
+          const mailtoUrl = `mailto:deshmukhfarmosr@gmail.com?subject=${encodeURIComponent(fallbackSubject)}&body=${encodeURIComponent(fallbackBody)}`;
+          window.location.href = mailtoUrl;
+          contactConfirmation.textContent = 'Online delivery failed. Your email app should open with your inquiry details.';
+        } finally {
+          contactSubmitButton.disabled = false;
+          contactSubmitButton.textContent = 'Submit';
+          contactConfirmation.classList.remove('hidden');
+        }
+      });
+
+    });
+  </script>
+</body>
+</html>
